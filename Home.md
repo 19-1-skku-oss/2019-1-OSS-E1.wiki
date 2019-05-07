@@ -1,1 +1,1 @@
-![알고](https://nesoy.github.io/150x150/https://nesoy.github.io/assets/logo/algorithm.png)
+![알고](https://nesoy.github.io/assets/logo/algorithm.png)
