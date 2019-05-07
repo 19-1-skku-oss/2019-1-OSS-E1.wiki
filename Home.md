@@ -1,1 +1,1 @@
-Welcome to the 2019-1-OSS-E1 wiki!
+![알고](https://nesoy.github.io/150x150/https://nesoy.github.io/assets/logo/algorithm.png)
