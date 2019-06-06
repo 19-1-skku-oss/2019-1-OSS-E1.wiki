@@ -57,8 +57,14 @@
 * Shell sort 구현
 
 ***
-서보현
+## 서보현
+5월 28일
+* Queue에 관련된 백준 문제 - 토마토 농장
+* Brute-Force 알고리즘 문제 - Tetromino
 
+6월 4일
+* DFS & BFS 를 차례대로 구현 
+* Hashing 관련된 문제 풀이
 ***
 ## 김승윤
 
