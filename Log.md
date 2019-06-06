@@ -60,15 +60,15 @@
 ## 서보현
 5월 28일
 ### Queue
-* Queue에 관련된 백준 문제 - 토마토 농장
+* Queue를 이용해 토마토 농장의 토마토들이 전체 다 익는데 얼마나 걸릴까
 ### Brute-Force
-* Brute-Force 알고리즘 문제 - Tetromino
+* 테트로미노(Tetromino)를 이용한 브루트 포스 구현
 
 6월 4일
-### DFS와 BFS
-* DFS & BFS 를 차례대로 구현 
+### DFS & BFS
+* 그래프 노드를 DFS와 BFS로 차례대로 탐색하는 문제 풀이 
 ### Hashing
-* Hashing 관련된 문제 풀이
+* 주어진 문자열의 해시값을 구하는 문제 풀이
 ***
 ## 김승윤
 
