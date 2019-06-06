@@ -25,4 +25,20 @@
 
 서보현
 
-김승윤
+***
+## 김승윤
+
+5월 28일
+### Stack
+*stack 구조를 활용한 Reverse Print 함수 구현 
+*stack 구조를 활용한 Parenthesis Matching 함수 구현
+
+6월 4일   
+*폴더 정리를 위해 이전에 올렸던 linked list, queue, array list 관련 함수 구현 자료들 삭제 후 다시 pull-request
+
+### Linked List
+*element를 insert, remove, print, clear하는 함수 구현 
+### Queue
+*Queue 자료 구조 구현
+### Array List 
+*array list 내에 element insert, remove하는 함수 구현 
