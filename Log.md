@@ -38,10 +38,10 @@
 * Merge sort 구현 및 완성
 
 ### Quick sort
-6월 1일
-* Quick sort 구현
+6월 2일
+* Quick sort구현
 6월 6일
-*Quick sort완성
+* Quick sort버그 수정 및 완성
 
 ### Heap Sort
 6월 2일
