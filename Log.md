@@ -22,7 +22,41 @@
 ***
 
 이상현
+### Radix sort
+5월 25일
+* Radix Sort구현
+* 버그 수정
+5월 27일
+* Radix Sort 완성
 
+### Selection sort
+5월 28일
+* Selection sort완성
+
+### Merge sort
+5월 30일
+* Merge sort 구현 및 완성
+
+### Quick sort
+6월 1일
+* Quick sort 구현
+6월 6일
+*Quick sort완성
+
+### Heap Sort
+6월 2일
+* Heap과 관련 함수 구현
+* Heap sort 구현현
+
+### Priority Queue
+6월 2일
+* Heap을 이용해 Priority queue 구현
+
+### Shell sort
+6월 6일
+* Shell sort 구현
+
+***
 서보현
 
 ***
