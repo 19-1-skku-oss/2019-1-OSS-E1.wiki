@@ -9,7 +9,7 @@ master인 VentGrey씨에게 pull request요청
 ## 6월 8일
 오전 5시 26분에 pull request가 받아들여짐으로 master branch에 merge되었다.
 
-#팀원별 Log
+# 팀원별 Log
 ## 우병수
 ### Insertion sort
 5월 21일
