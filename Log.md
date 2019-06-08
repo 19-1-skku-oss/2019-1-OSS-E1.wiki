@@ -33,7 +33,7 @@ _**오전 5시 26분에 pull request가 받아들여짐으로 master branch에 m
 
 ***
 
-##이상현
+## 이상현
 ### Radix sort
 5월 25일
 * Radix Sort구현
